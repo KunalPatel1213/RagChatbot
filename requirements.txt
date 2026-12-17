@@ -1,0 +1,39 @@
+# Core framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+
+# LLM providers (keep what you use)
+langchain-openai        # OpenAI and Azure OpenAI
+langchain-anthropic     # Claude
+langchain-groq          # Groq chat models
+
+# Document readers
+pypdf                   # PDF
+fonttools               # PDF CFF font decoding
+python-docx             # Word (.docx)
+docx2txt                # Word loader used by LangChain
+openpyxl                # Excel (.xlsx)
+pandas                  # Excel/CSV tables
+
+# Embeddings (multilingual, good for Hindi + English)
+sentence-transformers
+
+# Vector store and keyword search
+chromadb
+langchain-chroma
+rank-bm25               # hybrid search (BM25 + vector)
+
+# Utilities
+python-dotenv           # load API keys from .env
+tiktoken
+rich                    # readable terminal output
+
+# API / UI (optional)
+fastapi
+uvicorn
+streamlit
+faster-whisper         # Local Hindi/English speech-to-text
+av>=11,<19             # faster-whisper 1.2.1 passes metadata_errors to av.open
